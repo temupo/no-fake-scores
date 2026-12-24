@@ -1,0 +1,9 @@
+{
+  "name": "no-fake-scores",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "test": "node --test" }
+}

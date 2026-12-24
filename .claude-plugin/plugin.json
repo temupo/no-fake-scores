@@ -1,0 +1,10 @@
+{
+  "name": "no-fake-scores",
+  "version": "1.0.0",
+  "description": "Finds out how people can cheat on your game's high score list, fixes it, and proves the fix. Good players still get in.",
+  "author": { "name": "temupo" },
+  "homepage": "https://github.com/temupo/no-fake-scores",
+  "repository": "https://github.com/temupo/no-fake-scores",
+  "license": "MIT",
+  "keywords": ["leaderboard", "high-score", "anti-cheat", "browser-game", "games"]
+}

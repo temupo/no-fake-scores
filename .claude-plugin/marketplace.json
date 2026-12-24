@@ -1,0 +1,6 @@
+{
+  "name": "no-fake-scores",
+  "owner": { "name": "temupo" },
+  "description": "Finds out how people can cheat on your game's high score list, then fixes it.",
+  "plugins": [{ "name": "no-fake-scores", "source": "./", "description": "Finds out how people can cheat on your game's high score list, fixes it, and proves the fix. Good players still get in." }]
+}
